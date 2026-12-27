@@ -29,13 +29,13 @@ i coach inside of [AI Frontrunners](https://timchao.ai) w/ [tim chao](https://x.
 <img src="https://go-skill-icons.vercel.app/api/icons?i=ts,nextjs,react,tailwind,supabase,postgres,vercel,aws,render,claude,pnpm&theme=dark" />
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/joe-bren/joe-bren/output/streak.svg?v=2" />
+  <img src="https://raw.githubusercontent.com/joebrenai/joebrenai/output/streak.svg?v=2" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joe-bren/joe-bren/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/joe-bren/joe-bren/output/snake.svg" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/joebrenai/joebrenai/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/joebrenai/joebrenai/output/snake.svg" />
   </picture>
 </p>
 
